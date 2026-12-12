@@ -1,4 +1,5 @@
 import Image from "next/image";
+import About from "../components/About";
 import Footer from "../components/Footer";
 import Hero from "../components/Hero";
 import { profile, projects } from "../data/profile";
@@ -31,6 +32,7 @@ const Home = () => {
       </header>
 
       <Hero />
+      <About />
 
       <section
         id="work"

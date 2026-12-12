@@ -3,7 +3,7 @@ import { profile } from "../data/profile";
 const Hero = () => {
   return (
     <section
-      id="about"
+      id="hero"
       aria-labelledby="hero-heading"
       className="fade-in mx-auto max-w-6xl px-6 pb-24 pt-20 sm:px-10 sm:pb-32 sm:pt-28 lg:px-12"
     >

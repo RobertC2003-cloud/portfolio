@@ -98,25 +98,25 @@ const ContactForm = () => {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="border-t border-[#20251f]/15 bg-[#eeefe7] px-6 py-20 dark:border-white/15 dark:bg-[#1e241e] sm:px-10 sm:py-28 lg:px-12"
+      className="border-t border-slate-200 bg-slate-50/90 px-6 py-20 dark:border-neon-cyan/20 dark:bg-transparent sm:px-10 sm:py-28 lg:px-12"
     >
-      <div className="mx-auto max-w-3xl">
-        <p className="mb-3 text-xs font-medium uppercase tracking-[0.18em] text-[#70766b] dark:text-[#a8ada2]">
+      <div className="glass mx-auto max-w-3xl rounded-2xl border-slate-200 p-6 dark:border-neon-cyan/20 sm:p-10">
+        <p className="mb-3 font-mono text-xs uppercase tracking-[0.18em] text-cyan-800 before:mr-2 before:content-['//'] dark:text-neon-cyan">
           Get in touch
         </p>
         <h2
           id="contact-heading"
-          className="text-3xl font-medium tracking-tight sm:text-4xl"
+          className="text-3xl font-medium tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl"
         >
           Contact
         </h2>
-        <p className="mt-4 text-base leading-7 text-[#62685f] dark:text-[#b7bdb2]">
+        <p className="mt-4 text-base leading-7 text-slate-600 dark:text-slate-300">
           Have an opportunity or a project in mind? Send me a message.
         </p>
 
         <form noValidate onSubmit={handleSubmit} className="mt-8 space-y-6">
           <div>
-            <label htmlFor="contact-name" className="text-sm font-medium">
+            <label htmlFor="contact-name" className="font-mono text-sm font-medium text-slate-800 dark:text-slate-200">
               Name
             </label>
             <input
@@ -130,7 +130,7 @@ const ContactForm = () => {
               onBlur={() => handleBlur("name")}
               aria-invalid={touched.name && Boolean(errors.name)}
               aria-describedby={touched.name && errors.name ? "contact-name-error" : undefined}
-              className="mt-2 w-full rounded-md border border-[#20251f]/20 bg-white px-4 py-3 text-[#20251f] outline-none transition focus:border-[#82904c] focus:ring-2 focus:ring-[#82904c]/20 dark:border-white/20 dark:bg-[#151914] dark:text-[#f3f2ea] dark:focus:border-[#b8c68a] dark:focus:ring-[#b8c68a]/20"
+              className="glass mt-2 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-500 focus:border-cyan-700 focus-visible:ring-2 focus-visible:ring-cyan-700 dark:border-neon-cyan/30 dark:text-slate-100 dark:placeholder:text-slate-400 dark:focus:border-neon-cyan dark:focus-visible:ring-neon-cyan"
             />
             {touched.name && errors.name && (
               <p
@@ -144,7 +144,7 @@ const ContactForm = () => {
           </div>
 
           <div>
-            <label htmlFor="contact-email" className="text-sm font-medium">
+            <label htmlFor="contact-email" className="font-mono text-sm font-medium text-slate-800 dark:text-slate-200">
               Email
             </label>
             <input
@@ -158,7 +158,7 @@ const ContactForm = () => {
               onBlur={() => handleBlur("email")}
               aria-invalid={touched.email && Boolean(errors.email)}
               aria-describedby={touched.email && errors.email ? "contact-email-error" : undefined}
-              className="mt-2 w-full rounded-md border border-[#20251f]/20 bg-white px-4 py-3 text-[#20251f] outline-none transition focus:border-[#82904c] focus:ring-2 focus:ring-[#82904c]/20 dark:border-white/20 dark:bg-[#151914] dark:text-[#f3f2ea] dark:focus:border-[#b8c68a] dark:focus:ring-[#b8c68a]/20"
+              className="glass mt-2 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-500 focus:border-cyan-700 focus-visible:ring-2 focus-visible:ring-cyan-700 dark:border-neon-cyan/30 dark:text-slate-100 dark:placeholder:text-slate-400 dark:focus:border-neon-cyan dark:focus-visible:ring-neon-cyan"
             />
             {touched.email && errors.email && (
               <p
@@ -172,7 +172,7 @@ const ContactForm = () => {
           </div>
 
           <div>
-            <label htmlFor="contact-message" className="text-sm font-medium">
+            <label htmlFor="contact-message" className="font-mono text-sm font-medium text-slate-800 dark:text-slate-200">
               Message
             </label>
             <textarea
@@ -187,7 +187,7 @@ const ContactForm = () => {
               aria-describedby={
                 touched.message && errors.message ? "contact-message-error" : undefined
               }
-              className="mt-2 w-full resize-y rounded-md border border-[#20251f]/20 bg-white px-4 py-3 text-[#20251f] outline-none transition focus:border-[#82904c] focus:ring-2 focus:ring-[#82904c]/20 dark:border-white/20 dark:bg-[#151914] dark:text-[#f3f2ea] dark:focus:border-[#b8c68a] dark:focus:ring-[#b8c68a]/20"
+              className="glass mt-2 w-full resize-y rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none transition focus:border-cyan-700 focus-visible:ring-2 focus-visible:ring-cyan-700 dark:border-neon-cyan/30 dark:text-slate-100 dark:focus:border-neon-cyan dark:focus-visible:ring-neon-cyan"
             />
             {touched.message && errors.message && (
               <p
@@ -203,7 +203,7 @@ const ContactForm = () => {
           <button
             type="submit"
             disabled={!isFormValid}
-            className="rounded-full bg-[#20251f] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#82904c] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#82904c] disabled:cursor-not-allowed disabled:opacity-50 dark:bg-[#dce7dc] dark:text-[#20251f] dark:hover:bg-[#b8c68a]"
+            className="glow-cyan rounded-full bg-neon-cyan px-6 py-3 font-mono text-sm font-semibold text-void transition-colors hover:bg-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-700 dark:focus-visible:outline-neon-cyan disabled:cursor-not-allowed disabled:opacity-50"
           >
             Send message
           </button>

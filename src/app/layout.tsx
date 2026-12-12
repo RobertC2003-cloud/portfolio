@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import CyberBackground from "../components/CyberBackground";
+import DigitalRain from "../components/DigitalRain";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -25,10 +27,14 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable}`}
+      className={`dark ${geistSans.variable} ${geistMono.variable}`}
       suppressHydrationWarning
     >
-      <body className="antialiased">{children}</body>
+      <body className="relative isolate bg-white antialiased dark:bg-void">
+        <CyberBackground />
+        <DigitalRain />
+        {children}
+      </body>
     </html>
   );
 }

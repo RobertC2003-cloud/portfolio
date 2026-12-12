@@ -63,7 +63,7 @@ const Home = () => {
                 Selected work
               </h2>
             </div>
-            <span className="pb-1 font-mono text-xs text-slate-600 dark:text-slate-400">03 projects</span>
+            <span className="pb-1 font-mono text-xs text-slate-600 dark:text-slate-400">04 projects</span>
           </div>
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -107,14 +107,26 @@ const Home = () => {
                   <p className="mt-2 flex-1 text-sm leading-6 text-slate-600 dark:text-slate-300">
                     {project.description}
                   </p>
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-4 inline-flex w-fit items-center gap-2 font-mono text-sm font-medium text-cyan-800 underline decoration-cyan-700 decoration-1 underline-offset-4 transition-colors hover:text-cyan-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-700 dark:text-neon-cyan dark:decoration-neon-cyan dark:hover:text-cyan-200 dark:focus-visible:outline-neon-cyan"
-                  >
-                    View project <span aria-hidden="true">↗</span>
-                  </a>
+                  <div className="mt-4 flex flex-wrap gap-4">
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex w-fit items-center gap-2 font-mono text-sm font-medium text-cyan-800 underline decoration-cyan-700 decoration-1 underline-offset-4 transition-colors hover:text-cyan-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-700 dark:text-neon-cyan dark:decoration-neon-cyan dark:hover:text-cyan-200 dark:focus-visible:outline-neon-cyan"
+                    >
+                      View project <span aria-hidden="true">↗</span>
+                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex w-fit items-center gap-2 font-mono text-sm font-medium text-cyan-800 underline decoration-cyan-700 decoration-1 underline-offset-4 transition-colors hover:text-cyan-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-700 dark:text-neon-cyan dark:decoration-neon-cyan dark:hover:text-cyan-200 dark:focus-visible:outline-neon-cyan"
+                      >
+                        GitHub <span aria-hidden="true">↗</span>
+                      </a>
+                    )}
+                  </div>
                 </div>
               </article>
             ))}
